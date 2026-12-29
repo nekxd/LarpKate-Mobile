@@ -3,7 +3,7 @@
 Статическая копия сайта Kate Mobile с правками:
 
 - Скачивание: [nekxd.fun/su.ynd.kate81.apk](https://nekxd.fun/su.ynd.kate81.apk)
-- Группа: [LegacyVK](https://legacyvk.cloudpub.ru/kate)
+- Группа: [LegacyVK](https://vk.ynd.su/kate)
 - Упоминания ВКонтакте, Google Play и 4pda удалены; удалён также счётчик Google Analytics.
 
 Структура: `index.html`, `css/`, `js/`, `images/`, `fonts/`.
